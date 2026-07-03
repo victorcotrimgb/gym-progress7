@@ -1,0 +1,9 @@
+GYM PROGRESS PRO - PWA COMPLETO V4
+
+Mudanças:
+- nova aba Resumo para ver resumo final de treino
+- escolher data específica e ver o treino daquele dia
+- calendário navega por meses anteriores e próximos
+- histórico com caixa de pesquisa digitável
+- edição de nome e músculos ativados do exercício
+- mantém Cardio como Ca no calendário e visual moderno
